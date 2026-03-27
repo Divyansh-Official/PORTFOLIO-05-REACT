@@ -1,0 +1,46 @@
+{
+  "name": "DIVYANSH TIWARI",
+  "title": "Software Engineer",
+  "tagline": "Diving deeper into app performance optimization and user experience design & Excited to learn new technologies and take on challenges that push my skills .",
+  "bio": "I’m a passionate and detail-oriented Software Engineer skilled in Java, Android development, React Native and Firebase integration. I create scalable, user-focused applications with clean, efficient code and have a strong grasp of backend development, APIs, and cloud technologies. With solid DSA knowledge and a problem-solving mindset, I excel at building innovative, high-performance solutions that deliver seamless user experiences.",
+
+  "avatar": "https://media.licdn.com/dms/image/v2/D5603AQH06YOVuO862w/profile-displayphoto-scale_200_200/B56Z0lsNiYJwAY-/0/1774453872658?e=1776297600&v=beta&t=0m3lvfI1SxGEb4vNaFa4NgJBMQlWm7DR_0sDVFNy4Do",
+  "initials": "D",
+
+  "openForWork": false,
+  "availableFor": "Full-time · Freelance · Remote",
+
+  "email": "iamdivyanshtiwari@email.com",
+
+  "resume": {
+    "label": "Download CV",
+    "url": "https://drive.google.com/file/d/17sWvHkJOlSJQjwex2hH-DiG4ZF2YwbVN/view"
+  },
+
+  "socials": [
+    {
+      "platform": "GitHub",
+      "icon": "https://icons8.com/icon/62856/github",
+      "url": "https://github.com/Divyansh-Official",
+      "username": "@Divyansh-Official"
+    },
+    {
+      "platform": "LinkedIn",
+      "icon": "https://icons8.com/icon/98960/linkedin",
+      "url": "https://linkedin.com/in/iamdivyanshtiwari",
+      "username": "iamdivyanshtiwari"
+    },
+    {
+      "platform": "Twitter",
+      "icon": "https://icons8.com/icon/01GWmP9aUoPj/x",
+      "url": "https://x.com/codedivyansh",
+      "username": "@codedivyansh"
+    },
+    {
+      "platform": "Instagram",
+      "icon": "https://icons8.com/icon/dz63urxyxSdO/instagram-circle",
+      "url": "https://www.instagram.com/codewithdivyansh",
+      "username": "@codewithdivyansh"
+    }
+  ]
+}
